@@ -19,3 +19,15 @@ The product catalog service is a critical component of the eshop online store. I
 - **Security:** The product catalog service should ensure data security and privacy, protecting sensitive information and complying with relevant regulations.
 - **High availability:** The product catalog service should be highly available to operate 24/7 and serve customers globally.
 - **SEO Optimization:** The product catalog service should be optimized for search engines, with SEO-friendly URLs, meta tags, and structured data for products.
+
+## Database Engine Choice
+
+**SQL**
+
+- **MySQL:**
+- **Postgres:**
+
+**NoSQL**
+
+- **Mongodb:**
+- **Apache Cassandra:**
