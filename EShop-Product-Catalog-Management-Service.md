@@ -31,3 +31,7 @@ The product catalog service is a critical component of the eshop online store. I
 
 - **Mongodb:**
 - **Apache Cassandra:**
+
+## Data Model
+
+![eshop-catalog](https://github.com/dksifoua/eshop-catalog-service/assets/26673598/9018c469-5295-4799-a06e-b6c8f8635934)
