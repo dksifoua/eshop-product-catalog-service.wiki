@@ -22,15 +22,15 @@ The product catalog service is a critical component of the eshop online store. I
 
 ## Database Engine Choice
 
-**SQL**
-
-- **MySQL:**
-- **Postgres:**
-
-**NoSQL**
-
-- **Mongodb:**
-- **Apache Cassandra:**
+| Database        | MySQL                                                                                        | Postgres                                                                                    | MongoDB                                                                                                  | Apache Cassandra                                                                                        |
+|-----------------|----------------------------------------------------------------------------------------------|---------------------------------------------------------------------------------------------|----------------------------------------------------------------------------------------------------------|---------------------------------------------------------------------------------------------------------|
+| Type            | RDBMS - Relational Database Management System                                                | ORDBMS - Object-Relational Database Management System                                       | NoSQL Document Database                                                                                  | NoSQL Wide-Column Store                                                                                 |
+| Storage Engine  | Support multiple storage engines (eg. InnoDBn MyISAM)                                        | Single storage engine with support for advanced data types (eg. JSONB, arrays)              | WiredTiger (default), others available                                                                   | LSM-tree based                                                                                          |
+| ACID Compliance | Yes                                                                                          | Yes                                                                                         | Yes (since version 4.0 with multi-document transactions                                                  | No (eventual consistency model)                                                                         |
+| Scalability     | Vertical scalability is strong horizontal scalability is limited                             | Good vertical scalability, improving horizontal scalability through extensions like citus   | Excellent horizontal scalability with sharding                                                           | Excellent horizontal scalability and fault tolerance                                                    |
+| Use Cases       | Web applications, e-commerce, content management system                                      | Geospatial databases, applications requiring complex queries, data analytics                | Big data applications, content management, real-time analytics                                           | Time-series data, high-scale applications, write-heavy workloads                                        |
+| Pros            | Mature and widely used, good documentation, large community                                  | Advanced features (eg. full-text search, window functions), extensibility, strong community | Schema-less design, good performance for read-heavy applications, strong support for gepspatial data     | Linear scalability, high availability, distributed design                                               |
+| Cons            | Limited horizontal scalability, performance can degrade with complex query on large datasets | Can be more resource-intensive than MySQL, complex configuration for optimal performance    | Limited transaction support compared to RDBMS, potential data consistency issues in sharded environments | Steep learning curve, complex data modeling, eventual consistency can be challenging for some use cases |
 
 ## Data Model
 
